@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 212" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+ <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle r=".8" cx="1" cy="1" fill="#abc9dc" opacity=".35"/></pattern>
+ <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" stroke="#91cfcc" opacity=".6" stroke-width=".9"/></pattern>
+ <path id="deck" d="M0 0 135-55 270 0 135 55Z"/>
+ <g id="map"><path d="M0 0H184V184H0Z" fill="url(#grid)" stroke="#96c9ce" stroke-width="1.4"/></g>
+ <g id="vertex" stroke="#172842" stroke-width="1.5" fill="#f3d39b"><circle r="4.6"/></g>
+</defs>
+<rect x="2" y="2" height="204" width="418" fill="url(#dots)"/>
+<g transform="translate(88 148)">
+ <use href="#deck" fill="#244458" stroke="#77b1bd"/>
+ <g transform="matrix(.734 .299 -.734 .299 135 -55)"><use href="#map"/><path fill="#8edaca" opacity=".6" d="M23 46h46v23H23ZM115 23h23v69h-23ZM92 115h46v46H92ZM46 92h23v46H46Z"/></g>
+</g>
+<path d="M88 64v84M223 9v84M358 64v84M223 119v84" stroke="#e3d3aa" stroke-dasharray="2 5"/>
+<g transform="translate(88 106)">
+ <use href="#deck" fill="#1e384f" fill-opacity=".83" stroke="#98d3cc"/>
+ <g transform="matrix(.734 .299 -.734 .299 135 -55)" stroke="#a6ded0" stroke-width="1.7">
+  <path d="M0 92h184M92 0v184M46 0v92M0 46h92M138 92v92M92 138h92M138 115h46M161 92v46" />
+  <path fill="#8bd5c4" fill-opacity=".6" d="M0 46h46v46H0zM92 92h46v46H92ZM138 115h23v23h-23Z"/>
+ </g>
+</g>
+<g transform="translate(88 64)">
+ <use href="#deck" fill="#213d55" fill-opacity=".95" stroke="#ebce97" stroke-width="1.5"/>
+ <path d="m33 0 47-12 42-18 54 8 46 24-29 16-54 14-67-14Zm47-12 46 18 50-28m-54-8 4 36 67 12-17-40M72 18l54-12 13 26" stroke="#eec98a" stroke-width="1.5"/>
+ <use href="#vertex" x="33"/><use href="#vertex" x="80" y="-12"/><use href="#vertex" x="122" y="-30"/><use href="#vertex" x="176" y="-22"/><use href="#vertex" x="222" y="2"/><use href="#vertex" x="193" y="18"/><use href="#vertex" x="139" y="32"/><use href="#vertex" x="72" y="18"/>
+ <circle cx="126" cy="6" r="10" stroke="#fbcd81"/><circle cx="126" cy="6" r="5.5" fill="#f9d78c"/>
+</g>
+<g stroke="#bbd4db" opacity=".7"><path d="M142 42H66L50 26H25M340 113h47l12-12M139 169H58l-14 14"/><circle cx="25" cy="26" r="2.5"/><circle cx="399" cy="101" r="2.5"/><circle cx="44" cy="183" r="2.5"/></g>
+</svg>
